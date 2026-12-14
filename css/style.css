@@ -1,0 +1,16 @@
+:root{--navy:#12324a;--blue:#1769aa;--green:#72a832;--ink:#243746;--muted:#667987;--pale:#f3f7f8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.65}
+.navbar{background:#fff;box-shadow:0 3px 18px #12324a12}.navbar-brand img{width:54px;height:54px;object-fit:contain;border-radius:8px}.brand-name{font-weight:800;color:var(--navy);letter-spacing:.02em}
+.nav-link{font-weight:600;color:var(--navy)!important}.nav-link:hover{color:var(--green)!important}
+.hero{background:linear-gradient(115deg,#0e2d43ed,#145a7be0),url('../assets/equipamentos-ordenha.jpg') center/cover;color:#fff;padding:100px 0 92px}
+.hero h1{font-size:clamp(2.2rem,5vw,4.1rem);font-weight:800;line-height:1.08;max-width:850px}.hero p{font-size:1.15rem;max-width:700px;color:#e4eef3}
+.btn-rural{background:var(--green);border-color:var(--green);color:#fff;font-weight:700;padding:.8rem 1.25rem}.btn-rural:hover{background:#5d8e29;color:#fff}
+.btn-outline-light{font-weight:700;padding:.8rem 1.25rem}.section-pad{padding:76px 0}.eyebrow{color:var(--green);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.14em}.section-title{color:var(--navy);font-weight:800;letter-spacing:-.03em}
+.feature-card,.product-card,.info-card{height:100%;border:1px solid #e5ecef;border-radius:18px;background:#fff;box-shadow:0 12px 32px #12324a0a;overflow:hidden}
+.feature-card{padding:28px}.feature-icon{width:52px;height:52px;border-radius:15px;background:#edf5e5;color:var(--green);display:grid;place-items:center;font-size:1.5rem;margin-bottom:18px}
+.product-card img{width:100%;height:255px;object-fit:cover;background:#f7f8f8}.product-card .card-body{padding:22px}
+.soft-bg{background:var(--pale)}.about-image{width:100%;height:100%;min-height:360px;object-fit:cover;border-radius:22px}
+.contact-band{background:linear-gradient(120deg,var(--navy),#1a6681);color:#fff;border-radius:24px;padding:42px}
+footer{background:#0c2638;color:#d8e3e9;padding:54px 0 22px}footer h5{color:#fff;font-weight:800}footer a{color:#d8e3e9;text-decoration:none}footer a:hover{color:#a7d36e}footer .small-muted{color:#a9bbc5}
+.inner-hero{background:linear-gradient(120deg,var(--navy),#1c6882);color:white;padding:62px 0}.content-card{background:#fff;border:1px solid #e7edef;border-radius:18px;padding:clamp(22px,4vw,42px);box-shadow:0 12px 32px #12324a0a}.content-card h2{color:var(--navy);font-size:1.25rem;font-weight:800;margin-top:2rem}.content-card h2:first-child{margin-top:0}
+@media(max-width:767px){.hero{padding:76px 0}.section-pad{padding:56px 0}.contact-band{padding:28px}.product-card img{height:220px}}
